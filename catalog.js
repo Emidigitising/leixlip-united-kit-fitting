@@ -31,7 +31,7 @@ window.CATALOG = [
   { group: "Playing kit", id: "shorts", name: "Embroidered Playing Shorts", sizes: priced(11, 13), note: "Age 4-6 is one size, Age 8-10 is one size" },
   { group: "Playing kit", id: "socks", name: "Team Socks", sizes: SOCKS_ALL },
   { group: "Playing kit", id: "zip", name: "Crested Quarter-Zip Top", sizes: priced(23, 27), initials: ONE() },
-  { group: "Playing kit", id: "hoodie", name: "Crested Hooded Sweatshirt", sizes: priced(33, 40), initials: ONE() },
+  { group: "Playing kit", id: "hoodie", name: "Crested Hoodie", sizes: priced(33, 40), initials: ONE() },
   { group: "Playing kit", id: "pants", name: "Crested Track Pants", sizes: priced(24, 28), initials: ONE() },
   { group: "Playing kit", id: "rain", name: "Crested Shower Jacket", sizes: priced(22, 27), initials: ONE() },
   { group: "Playing kit", id: "rain-hi", name: "Premium Weather Jacket", sizes: priced(37, 45), initials: ONE() },

@@ -70,3 +70,4 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,va
 .del{background:#fde8e8;color:#a11;font-size:15px;padding:10px 12px}
 .filebtn{border-style:solid}
 [hidden]{display:none!important}
+select.big{font-size:16px}

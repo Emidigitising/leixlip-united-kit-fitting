@@ -30,7 +30,8 @@ function productSelect(l) {
   for (const p of CATALOG) {
     if (p.group !== g) { if (g) h += "</optgroup>"; h += `<optgroup label="${esc(p.group)}">`; g = p.group; }
     const from = p.sizes ? Math.min(...Object.values(p.sizes)) : p.price;
-    h += opt(p.id, p.name + (from != null ? `  –  ${p.sizes && new Set(Object.values(p.sizes)).size > 1 ? "from " : ""}${eur(from)}` : ""), l.pid);
+    const fromLabel = from == null ? "" : ((p.sizes && new Set(Object.values(p.sizes)).size > 1 ? "from " : "") + "€" + (Number.isInteger(+from) ? String(from) : (+from).toFixed(2)));
+    h += opt(p.id, p.name + (from != null ? "  ·  " + fromLabel : ""), l.pid);
   }
   return h + "</optgroup>";
 }
