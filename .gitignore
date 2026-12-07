@@ -1,0 +1,9 @@
+.DS_Store
+*.png.bak
+preview-*.png
+screenshot-*.png
+live-page.png
+orders-test.csv
+orders-backup-test.json
+PIN.txt
+.git-credentials
