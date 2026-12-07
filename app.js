@@ -1,6 +1,6 @@
 (() => {
 const PIN_HASH = "43116f46b986a4b52e32a95960280f6fc79f702526fa598a5eaef6541c108943";
-const KEY = "espir-leixlip-united-orders-v1", SEQ = "espir-leixlip-united-seq-v1";
+const KEY = "nitro-leixlip-united-orders-v1", SEQ = "nitro-leixlip-united-seq-v1";
 const UNLOCK = "lu-fitting-unlocked";
 const $ = s => document.querySelector(s);
 const eur = n => "€" + (Math.round((+n || 0) * 100) / 100).toLocaleString("en-IE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
